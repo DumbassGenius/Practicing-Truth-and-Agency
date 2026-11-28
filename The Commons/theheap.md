@@ -186,7 +186,7 @@ Builds on [two unreachable ideals](#two-unreachable-ideals). Maybe a line of thr
 ### Striving
 *— Sebi*
 
-The creed is about striving toward ideals we can never reach. So "striving" might be a name for the whole thing, something like "strivinity". It might also be the word for prayers. It already ends the [morning practice](#morning-practice): "Today, I strive again." Relates to [ideal, practice, and what we have](#ideal-practice-and-what-we-have) and the open question in [names](#names).
+The creed is about striving toward ideals we can never reach. So "striving" might be a name for the whole thing, something like "strivinity", or "strivism". It might also be the word for prayers. It already ends the [morning practice](#morning-practice): "Today, I strive again." Relates to [ideal, practice, and what we have](#ideal-practice-and-what-we-have) and the open question in [names](#names).
 
 ### The heap
 *— Sebi*
