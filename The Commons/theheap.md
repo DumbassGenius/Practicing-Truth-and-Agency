@@ -193,4 +193,14 @@ The creed is about striving toward ideals we can never reach. So "striving" migh
 
 This file. Dump thoughts here and organize them later.
 
-### egg
+### The Core Principle of The Commons
+*- Sebi* 
+The main idea is that beliefs that are held strongly with an emotion of sacredness, allow for associated emotions are held more strongly. In principle, the practices that stem from such a belief are regarded as highly important, and the reactions in us in turn are more impactful. For example, habits that are created in accordance with an associated sacred belief are more likely to happen. Community is felt more strongly, we hold our values higher. 
+
+
+### Two goals of pages that might need separating
+*- Sebi* 
+There are two thing we want to achieve:
+We want to track justfications, and have a good way to navigate the logic of decisions. 
+We also want people to be able to navigate said justifications and be able to approach them in an intuitive way. 
+As much as I like to deal in generalities and unite things, these might be separate goals that don't always serve each other. 

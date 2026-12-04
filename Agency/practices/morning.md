@@ -1,6 +1,6 @@
 ---
 title: Morning Practice
-status: provisional
+status: draft
 date: 2026-11-25
 ---
 # Point
