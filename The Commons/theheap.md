@@ -195,3 +195,10 @@ This file. Dump thoughts here and organize them later.
 
 ### Hello 
 From Berend
+
+### Art 
+Art is an expression of one's understanding of themselves and the world around them. Giving meaning to the act of creating art.
+*— Berend*
+### The Creed could 
+The creed could be seen as a philosophy that will become a religeon or institute.
+*— Berend*
