@@ -192,3 +192,6 @@ The creed is about striving toward ideals we can never reach. So "striving" migh
 *— Sebi*
 
 This file. Dump thoughts here and organize them later.
+
+### Hello 
+From Berend
