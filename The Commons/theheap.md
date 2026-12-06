@@ -194,3 +194,8 @@ The creed is about striving toward ideals we can never reach. So "striving" migh
 This file. Dump thoughts here and organize them later.
 
 ### egg
+
+
+### Egg 2
+AHJ
+aff\
