@@ -23,10 +23,12 @@ date: 2026-12-02
 - Provisional, i'm still confused and figuring it out: There's two different walks: one for controlling your attention (focusing on the external world, noticing the little things you usually miss) and one for reflecting (examining your thoughts, noticing your emotions and opinions).
 
 # Unresolved
-- How can we introduce this practice gradually, especially for people who may find it boring or uncomfortable in a world full of readily available stimulation? 
+- How can we introduce this practice gradually, especially for people who might find it boring or uncomfortable in a world full of readily available stimulation? 
 - Maybe we need a more specific way to determine benefit/progress, which depends on the goal of the walk, which is still to be determined.
 - What to do when the attention drifts or there's discomfort during a silent walk. (for example for some people anxiety arises)
 - Should we set a specific time-frame (for how long and how often) or should each person decide for themselves?
+- Find a way to make this practice feel more appealing/important/carry more weight just because it is part of this philosophy (The Thing).
+- Find scientific evidence that this works for the purpose stated.
 
 
 # Justification
