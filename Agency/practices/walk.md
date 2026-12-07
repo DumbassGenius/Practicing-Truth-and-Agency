@@ -28,7 +28,7 @@ date: 2026-12-02
 - What to do when the attention drifts or there's discomfort during a silent walk. (for example for some people anxiety arises)
 - Should we set a specific time-frame (for how long and how often) or should each person decide for themselves?
 - Find a way to make this practice feel more appealing/important/carry more weight just because it is part of this philosophy (The Thing).
-- Find scientific evidence that this works for the purpose stated.
+- Find scientific evidence that this works for the purpose stated. https://www.harmonycounsellings.com/silent-walking-mindfulness-practice/
 
 
 # Justification
