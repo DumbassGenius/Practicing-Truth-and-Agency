@@ -18,15 +18,11 @@
     select.id = "branch-switcher";
     select.title = "Switch branch";
     select.setAttribute("aria-label", "Switch branch");
-    select.style.cssText =
-      "margin:0 .6rem;padding:.15rem .3rem;font:inherit;font-size:.7rem;" +
-      "color:inherit;background:transparent;border:1px solid currentColor;" +
-      "border-radius:.2rem;cursor:pointer;max-width:10rem";
+    addStyle();
     branches.forEach(function (b) {
       var opt = document.createElement("option");
       opt.value = b.path;
       opt.textContent = b.name;
-      opt.style.color = "#000";
       if (b.path === current) opt.selected = true;
       select.appendChild(opt);
     });
@@ -37,9 +33,24 @@
       var before = header.querySelector(".md-search, .md-header__source");
       header.insertBefore(select, before || null);
     } else {
-      select.style.cssText += ";position:fixed;right:1rem;bottom:1rem;z-index:10;background:#fff;color:#000";
+      select.style.cssText = "position:fixed;right:1rem;bottom:1rem;z-index:10";
       document.body.appendChild(select);
     }
+  }
+
+  // The menu uses the page's own text and background colors (from the
+  // theme), so it reads the same in light and dark mode in every browser.
+  function addStyle() {
+    if (document.getElementById("branch-switcher-style")) return;
+    var css = document.createElement("style");
+    css.id = "branch-switcher-style";
+    css.textContent =
+      "#branch-switcher,#branch-switcher option{" +
+      "color:var(--md-default-fg-color,#000);background-color:var(--md-default-bg-color,#fff)}" +
+      "#branch-switcher{margin:0 .6rem;padding:.15rem .3rem;font:inherit;font-size:.7rem;" +
+      "border:0;border-radius:.2rem;cursor:pointer;max-width:10rem}" +
+      "[data-md-color-scheme=slate] #branch-switcher{color-scheme:dark}";
+    document.head.appendChild(css);
   }
 
   // Open the same page on the other branch, or that branch's home page
