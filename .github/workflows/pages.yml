@@ -51,6 +51,7 @@ jobs:
           out="$GITHUB_WORKSPACE/_site"
           mkdir -p "$out/preview"
           items=""
+          json=""
 
           for branch in $(git for-each-ref --format='%(refname:strip=3)' refs/remotes/origin); do
             [ "$branch" = HEAD ] && continue
@@ -58,10 +59,17 @@ jobs:
             wt="$RUNNER_TEMP/wt-$slug"
             git worktree add --quiet --detach "$wt" "origin/$branch"
 
+            # Add the branch menu (kept on main in .github/site) to every build.
+            mkdir -p "$wt/_build/docs"
+            cp "$GITHUB_WORKSPACE/.github/site/branch-switcher.js" "$wt/_build/docs/"
+            printf '\nextra_javascript:\n  - branch-switcher.js\n' >> "$wt/mkdocs.yml"
+
             if [ "$branch" = main ]; then
               dest="$out"
+              path=""
             else
               dest="$out/preview/$slug"
+              path="preview/$slug/"
               # Mark previews in the header so they can't be mistaken for the real site.
               sed -i "s|^site_name: \(.*\)$|site_name: \1 (preview: $branch)|" "$wt/mkdocs.yml"
             fi
@@ -74,11 +82,16 @@ jobs:
               mkdir -p "$dest"
               cp -r "$wt/_build/site/." "$dest/"
               [ "$branch" = main ] || items="$items<li><a href=\"$slug/\">$branch</a></li>"
+              entry="{\"name\":\"$branch\",\"path\":\"$path\"}"
+              # main goes first in the menu
+              if [ "$branch" = main ]; then json="$entry${json:+,$json}"; else json="${json:+$json,}$entry"; fi
             else
               echo "::warning::Could not build branch $branch; skipping it."
             fi
             echo "::endgroup::"
           done
+
+          echo "[$json]" > "$out/branches.json"
 
           cat > "$out/preview/index.html" <<EOF
           <!DOCTYPE html>
