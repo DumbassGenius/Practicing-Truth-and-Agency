@@ -71,7 +71,8 @@ jobs:
               dest="$out/preview/$slug"
               path="preview/$slug/"
               # Mark previews in the header so they can't be mistaken for the real site.
-              sed -i "s|^site_name: \(.*\)$|site_name: \1 (preview: $branch)|" "$wt/mkdocs.yml"
+              # (Quoted, because the colon in "preview: x" breaks unquoted YAML.)
+              sed -i -E "s|^site_name: *[\"']?([^\"']*)[\"']? *$|site_name: \"\1 (preview: $branch)\"|" "$wt/mkdocs.yml"
             fi
 
             echo "::group::Building $branch"
