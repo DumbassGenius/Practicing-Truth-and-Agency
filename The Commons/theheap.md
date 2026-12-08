@@ -202,3 +202,41 @@ Art is an expression of one's understanding of themselves and the world around t
 ### The Creed could 
 The creed could be seen as a philosophy that will become a religeon or institute.
 *— Berend*
+
+### Separating agency and truth in the day
+*— Sebi*
+Perhaps the morning is more about agency, and the evening is for reflection and learning. 
+- *(Claude)* This matches [acting on approximations](#acting-on-approximations): care belongs to planning and conviction to acting. The current morning practice does both in a few minutes, so it starts in doubt and then has to climb out.
+- *(Claude)* The day as one loop: the evening sees, the morning chooses, the day acts, and the evening sees again.
+
+### Rethinking the morning practice
+*— Sebi, with Claude*
+
+The [morning practice](../Agency/practices/morning.md) melds several goals into one: making the morning feel sacred through ritual, building habits, and getting motivated for the day. When doing it, I end up thinking more about the words I want to say than about their meaning, and I don't feel the motivation. So we fix the words and simplify.
+- *(Claude)* There is a fourth goal hidden in it: self-examination ("I recognize…", "Lately I've been shaped by…"). That may belong in the evening.
+- *(Claude)* Making up words on the spot switches on the inner editor. In a ritual the words are fixed and known well enough that attention goes to their meaning. The risk of fixed words is going on autopilot.
+- *(Claude)* Motivation and if-then plans pair well: Oettingen's mental contrasting (WOOP: wish, outcome, obstacle, plan).
+
+For now we focus on one thing: a habit that makes the orientation (attending, choosing, learning) feel sacred. The rest waits.
+
+### A sacred habit as a stepping stone
+*— Sebi, with Claude*
+
+If the sacred morning practice really feels sacred, I can build a morning routine from it, and it becomes a stepping stone for other routines. The hope is that it makes taking agency feel sacred and important, gives a sense of purpose, and strengthens the habit. It's not meant to override what experts recommend for building habits, just to add the feeling that this thing I'm doing is sacred.
+- *(Claude)* Standard expert advice ([Gardner, Lally & Wardle 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/)): one simple action, a stable cue such as right after an existing routine, and repetition. In Lally's study, automaticity took a median of about 66 days with a wide range, and one missed day did little harm. Motivation is needed to start; once a habit is automatic it runs on cues.
+- *(Claude)* Therapists already link habits to meaning: behavioral activation schedules activities tied to values, ACT is built on values and committed action, and motivational interviewing draws out a person's own reasons. A sacred frame is a stronger version of this.
+- *(Claude)* For it: seeing a goal as sacred correlates with more commitment, time and meaning ([sanctification research](https://www.kennethpargament.com/sanctification-research)), and motivation that feels like one's own predicts habit strength ([Gardner & Lally 2013](https://discovery-pp.ucl.ac.uk/1349432/1/Gardner%20%26%20Lally%20-%20Accepted%20SDT%20and%20PA%20habit%20paper.pdf)). But the studies are mostly correlational and on religious samples. No study tests adding a non-religious sacred frame to a habit.
+- *(Claude)* Against it: losing or violating something held sacred causes more distress than an ordinary loss ([desecration and sacred loss](https://www.kennethpargament.com/desecration-and-sacred-loss)), so a missed day could feel like a violation. And "sacred" can slide into "should": guilt-driven motivation predicts worse maintenance.
+- *(Claude)* Stacking: the anchor has to be very hard to skip, since everything stacked on it falls with it. Add one habit at a time. [Gardner 2024](https://pure.uva.nl/ws/files/310367398/Social_Personality_Psych_-_2024_-_Gardner_-_What_is_habit_and_how_can_it_be_used_to_change_real_world_behaviour_.pdf) argues habit may be neither necessary nor sufficient for lasting change.
+- *(Claude)* A habit becomes automatic, and sacredness needs presence. These pull against each other.
+- *(Claude)* Don't cite Tian et al. 2018 on rituals and self-control: it was [retracted](https://www.pubmed.gov/38466335/).
+
+### Failing is not a violation
+*— Sebi, with Claude*
+
+A big part of the creed is that following your *own* motivation is sacred, not following what others give you. Done well, that should take away the feeling that the practice is imposed. And failing isn't a violation. It's natural and ok. If you notice that you didn't meet up, then noticing is itself a sacred act. Look back only to understand yourself better for the future. Failing is helpful, because it gives you the opportunity to learn, which is sacred.
+- *(Claude)* Failing itself isn't sacred; noticing and learning from it are. A miss that is never looked at is just drift.
+- *(Claude)* This matches relapse prevention: reading a lapse as a specific, fixable event rather than proof of who you are prevents full relapse (Marlatt's abstinence violation effect).
+- *(Claude)* Kindness doesn't lower standards. After failing a test, self-compassionate participants studied longer than both a self-esteem group and a neutral group ([Breines & Chen 2012](https://pubmed.ncbi.nlm.nih.gov/22645164/)). The neutral group did worst, so "neutral" may be the wrong tone. Warmth may work better.
+- *(Claude)* If the doing, the noticing and the learning are all sacred, the sacred thing is the orientation, not the practice. But if everything is sacred, nothing is set apart.
+- *(Claude)* Owning a practice isn't decided once. Yesterday's self can impose on today's. Whether a practice feels like "want" or "should" can be measured with self-determination theory questionnaires.
